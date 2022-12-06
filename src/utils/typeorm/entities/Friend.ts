@@ -1,6 +1,4 @@
-import { FriendStatus } from "src/utils/types";
 import { 
-	Column,
 	CreateDateColumn,
 	Entity, 
 	JoinColumn,
@@ -9,7 +7,7 @@ import {
 } from "typeorm";
 import { User } from "./User";
 
-@Entity({ name: 'friends '})
+@Entity({ name: 'friends' })
 export class Friend {
 	@PrimaryGeneratedColumn()
 	id: number;
@@ -24,7 +22,4 @@ export class Friend {
 
 	@CreateDateColumn()
 	createdAt: number;
-
-	@Column()
-	status: FriendStatus;
 }
